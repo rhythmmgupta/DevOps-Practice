@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="contact">
+
+    <header class="site-header">
+        <div class="brand">
+            <span class="brand-mark">M</span>
+            <div>
+                <p class="brand-kicker">Personal website</p>
+                <h1>My Website</h1>
+            </div>
+        </div>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card page-hero">
+            <p class="eyebrow">Contact</p>
+            <h2>Send a message</h2>
+            <p>Use the form below to send a quick note. The form validates your input before confirming success.</p>
+        </section>
+
+        <section class="card contact-layout">
+            <form id="contactForm" novalidate>
+                <label>
+                    Name
+                    <input type="text" name="name" id="name" placeholder="Your name" autocomplete="name" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+                </label>
+
+                <label>
+                    Message
+                    <textarea name="message" id="message" rows="6" placeholder="Tell me what you need" required></textarea>
+                </label>
+
+                <button class="button primary" type="submit">Submit message</button>
+                <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+            </form>
+
+            <aside class="contact-info">
+                <h3>Other details</h3>
+                <p>Email: test@example.com</p>
+                <p>Response time: usually within a day.</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Built for learning web development.</p>
+        <p id="year"></p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
